@@ -31,6 +31,7 @@ const { error, pending, data} = await useFetch(
 const repos = computed(
   () => data.value
     .filter(repo => repo.description)
+    .filter(repo => !repo.fork)
     .filter(repo => !excludedRepos.value.includes(repo.name))
     .sort((a, b) => b.stargazers_count - a.stargazers_count)
 );
