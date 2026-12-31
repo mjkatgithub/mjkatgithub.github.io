@@ -19,6 +19,11 @@
           "thumbnail": "none"
         },
         {
+          "title": "peertube",
+          "url": "https://peertube.org/a/mjkatweb_aka_bot007",
+          "thumbnail": "/assets/icons/peertube.png"
+        },
+        {
           "title": "Youtube",
           "url": "https://www.youtube.com/@MelchiorKannengieer",
           "thumbnail": "/assets/icons/youtube48.png"
